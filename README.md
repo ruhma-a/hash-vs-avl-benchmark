@@ -10,7 +10,7 @@ This system manages game/item inventories containing unique items. It provides f
 
 The repository evaluates trade-offs between $O(1)$ constant-time point lookups in hash tables and $O(\log N + K)$ range-pruned queries in balanced AVL search trees across dataset sizes of $N \in \{1000, 2000, 4000, 8000\}$ items.
 
-> 📄 **Analysis Report:** A complete analysis write-up detailing the architectural trade-offs, theoretical time complexities, and experimental discussion is available in [`Project2_Analysis.pdf`]([https://www.google.com/search?q=./Project2_Report.pdf](https://github.com/ruhma-a/hash-vs-avl-benchmark/blob/main/Project%202%20Analysis.pdf)).
+> 📄 **Analysis Report:** A complete analysis write-up detailing the architectural trade-offs, theoretical time complexities, and experimental discussion is available in [`Project 2 Analysis.pdf`](https://github.com/ruhma-a/hash-vs-avl-benchmark/blob/main/Project%202%20Analysis.pdf).
 
 ---
 
